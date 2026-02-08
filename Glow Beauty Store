@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Glow Beauty Store</h1>
+    </header>
+
+    <main>
+        <section class="products">
+            <!-- Producto 1 -->
+            <div class="product">
+                <img src="https://i.imgur.com/IJUDqWo.jpeg" alt="Máscara de pestañas">
+                <h2>Máscara de pestañas</h2>
+                <p>Precio: $280</p>
+                <button onclick="addToCart('Máscara de pestañas', 280)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 2 -->
+            <div class="product">
+                <img src="https://i.imgur.com/rDnlVnQ.jpeg" alt="Gloss">
+                <h2>Gloss</h2>
+                <p>Precio: $250</p>
+                <button onclick="addToCart('Gloss', 250)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 3 -->
+            <div class="product">
+                <img src="https://i.imgur.com/7NZS43h.jpeg" alt="Kit de brochas">
+                <h2>Kit de brochas</h2>
+                <p>Precio: $500</p>
+                <button onclick="addToCart('Kit de brochas', 500)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 4 -->
+            <div class="product">
+                <img src="https://i.imgur.com/ivcLPcf.jpeg" alt="Labial Matte">
+                <h2>Labial Matte</h2>
+                <p>Precio: $275</p>
+                <button onclick="addToCart('Labial Matte', 275)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 5 -->
+            <div class="product">
+                <img src="https://i.imgur.com/N3mYZjR.jpeg" alt="Rubor">
+                <h2>Rubor</h2>
+                <p>Precio: $380</p>
+                <button onclick="addToCart('Rubor', 380)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 6 -->
+            <div class="product">
+                <img src="https://i.imgur.com/01OIbK8.jpeg" alt="Primer">
+                <h2>Primer</h2>
+                <p>Precio: $330</p>
+                <button onclick="addToCart('Primer', 330)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 7 -->
+            <div class="product">
+                <img src="https://i.imgur.com/d8TT0RY.jpeg" alt="Lápiz de cejas">
+                <h2>Lápiz de cejas</h2>
+                <p>Precio: $100</p>
+                <button onclick="addToCart('Lápiz de cejas', 100)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 8 -->
+            <div class="product">
+                <img src="https://i.imgur.com/nViPTU6.jpeg" alt="Base">
+                <h2>Base</h2>
+                <p>Precio: $400</p>
+                <button onclick="addToCart('Base', 400)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 9 -->
+            <div class="product">
+                <img src="https://i.imgur.com/tsdzse8.jpeg" alt="Polvo">
+                <h2>Polvo</h2>
+                <p>Precio: $150</p>
+                <button onclick="addToCart('Polvo', 150)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 10 -->
+            <div class="product">
+                <img src="https://i.imgur.com/NBA7s47.jpeg" alt="Esponjas">
+                <h2>Esponjas</h2>
+                <p>Precio: $75</p>
+                <button onclick="addToCart('Esponjas', 75)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 11 -->
+            <div class="product">
+                <img src="https://i.imgur.com/a6A4IH1.jpeg" alt="Sombras de ojos">
+                <h2>Sombras de ojos</h2>
+                <p>Precio: $275</p>
+                <button onclick="addToCart('Sombras de ojos', 275)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 12 -->
+            <div class="product">
+                <img src="https://i.imgur.com/3aiPm2T.png" alt="Corrector">
+                <h2>Corrector</h2>
+                <p>Precio: $300</p>
+                <button onclick="addToCart('Corrector', 300)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 13 -->
+            <div class="product">
+                <img src="https://i.imgur.com/yGwhqX5.jpeg" alt="Delineador">
+                <h2>Delineador</h2>
+                <p>Precio: $175</p>
+                <button onclick="addToCart('Delineador', 175)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 14 -->
+            <div class="product">
+                <img src="https://i.imgur.com/51Gc1jK.jpeg" alt="Hidratador de labios">
+                <h2>Hidratador de labios</h2>
+                <p>Precio: $50</p>
+                <button onclick="addToCart('Hidratador de labios', 50)">Agregar al carrito</button>
+            </div>
+            <!-- Producto 15 -->
+            <div class="product">
+                <img src="https://i.imgur.com/fkTYZXp.jpeg" alt="Gel hidratante">
+                <h2>Gel hidratante</h2>
+                <p>Precio: $350</p>
+                <button onclick="addToCart('Gel hidratante', 350)">Agregar al carrito</button>
+            </div>
+        </section>
+
+        <section class="cart">
+            <h2>Carrito de compras</h2>
+            <label>Nombre del cliente: <input type="text" id="customerName"></label>
+            <label>Dirección: <input type="text" id="customerAddress"></label>
+            <div id="cartItems"></div>
+            <p id="subtotal">Subtotal: $0</p>
+            <p id="tax">Impuesto (18%): $0</p>
+            <p id="total">Total: $0</p>
+            <button onclick="emptyCart()">Vaciar carrito</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 70%;
+}
+
+.product {
+    background-color: white;
+    border: 1px solid #ccc;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+.cart {
+    background-color: #fff0f5;
+    border: 1px solid #ccc;
+    margin: 10px;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+input[type=text] {
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0;
+}let cart = [];
+
+function addToCart(name, price) {
+    const item = cart.find(i => i.name === name);
+    if (item) {
+        item.quantity++;
+    } else {
+        cart.push({ name, price, quantity: 1 });
+    }
+    updateCart();
+}
+
+function updateCart() {
+    const cartDiv = document.getElementById("cartItems");
+    cartDiv.innerHTML = "";
+    let subtotal = 0;
+    cart.forEach(item => {
+        const itemDiv = document.createElement("div");
+        itemDiv.textContent = `${item.name} x${item.quantity} - $${item.price * item.quantity}`;
+        const removeBtn = document.createElement("button");
+        removeBtn.textContent = "Eliminar";
+        removeBtn.onclick = () => {
+            item.quantity--;
+            if (item.quantity === 0) {
+                cart = cart.filter(i => i !== item);
+            }
+            updateCart();
+        };
+        itemDiv.appendChild(removeBtn);
+        cartDiv.appendChild(itemDiv);
+        subtotal += item.price * item.quantity;
+    });
+    document.getElementById("subtotal").textContent = `Subtotal: $${subtotal}`;
+    const tax = subtotal * 0.18;
+    document.getElementById("tax").textContent = `Impuesto (18%): $${tax.toFixed(2)}`;
+    const total = subtotal + tax;
+    document.getElementById("total").textContent = `Total: $${total.toFixed(2)}`;
+}
+
+function emptyCart() {
+    cart = [];
+    updateCart();
+}
